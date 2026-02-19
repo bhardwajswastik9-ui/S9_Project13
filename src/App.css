@@ -1,0 +1,136 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Container */
+.container {
+  padding: 2rem;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 28px;
+}
+
+/* Card - Glassmorphism */
+.card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  padding: 1.4rem;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* Image Wrapper */
+.img-wrapper {
+  position: relative;
+  background: #fff;
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.img-wrapper img {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+}
+
+/* Discount Badge */
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+  padding: 5px 10px;
+  font-size: 0.75rem;
+  border-radius: 20px;
+  font-weight: bold;
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Title */
+.card h3 {
+  font-size: 1.15rem;
+  margin: 1rem 0 0.4rem;
+  font-weight: 600;
+}
+
+/* Price */
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #00ffb3;
+  margin-bottom: 0.8rem;
+}
+
+/* Info Section */
+.info {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.info p {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+  opacity: 0.9;
+}
+
+.info span {
+  font-weight: 600;
+  color: #ffd166;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .title {
+    font-size: 1.8rem;
+  }
+}
